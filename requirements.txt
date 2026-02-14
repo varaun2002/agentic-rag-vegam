@@ -1,0 +1,14 @@
+langchain
+langchain-community
+langchain-google-genai
+langgraph
+pymilvus
+sentence-transformers
+unstructured[all-docs]
+python-docx
+python-pptx
+openpyxl
+streamlit
+python-dotenv
+pypdf
+rank-bm25

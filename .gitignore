@@ -1,0 +1,10 @@
+venv/
+milvus_data/
+__pycache__/
+*.pyc
+.env
+rag_system.log
+*.egg-info/
+.DS_Store
+data/*.pdf
+data/*.docx

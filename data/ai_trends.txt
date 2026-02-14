@@ -1,0 +1,16 @@
+Enterprise AI Trends 2024-2025
+
+1. Agentic AI Systems
+Companies are moving from simple chatbots to autonomous AI agents that execute multi-step workflows. Key players include Stuut (AR automation), AI Intime (enterprise workflows), and major cloud providers.
+
+2. Sovereign AI
+Enterprises in regulated industries (banking, healthcare, defense) require on-premise AI deployments due to data privacy and regulatory constraints. Market expected to reach $50B by 2027.
+
+3. RAG Systems
+Retrieval Augmented Generation has become the standard approach for enterprise knowledge management. Hybrid search combining dense vectors and sparse BM25 retrieval outperforms pure vector search by 23%.
+
+4. AI Governance
+Organizations are implementing AI risk frameworks to manage model drift, hallucination, and compliance. The EU AI Act mandates explainability for high-risk AI systems.
+
+5. Multi-modal AI
+Integration of text, image, and structured data processing in unified AI pipelines is accelerating enterprise adoption.

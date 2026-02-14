@@ -1,0 +1,29 @@
+Vegam Solutions Annual Report 2024
+
+Company Overview:
+Vegam Solutions is an enterprise AI platform company headquartered in New York, USA with offices in Dubai, India, and Singapore. Founded with a mission to operationalize AI for large enterprises.
+
+Products:
+- AI Intime: Sovereign AI platform for enterprise workflow automation
+- AI Risk Map: Risk assessment tool for enterprise AI deployments
+
+Clients:
+- Henkel: Global chemical and consumer goods company
+- BASF: World's largest chemical producer
+- Manufacturing sector clients across 12 countries
+
+Financial Highlights:
+- Revenue grew 40% YoY in 2024
+- 50+ enterprise deployments globally
+- Average deployment time: 3-4 days vs industry standard 6-18 months
+
+Technology Stack:
+- On-premise and air-gapped AI deployments
+- Integration with SAP, Oracle, NetSuite, Dynamics
+- Multi-agent orchestration framework
+- LLM-agnostic architecture
+
+Team:
+- 120 employees globally
+- 60% engineering team
+- Offices in 4 countries
